@@ -80,10 +80,10 @@ CREATE TABLE `tb_pelanggan` (
 --
 
 INSERT INTO `tb_pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat`, `no_telp`, `paket`) VALUES
-(2, 'ADI SETYO N', 'Jalan A. Yani No. 02 Randublatung- Blora  Jateng', '6281315029099', 2),
-(4, 'Dading Hermawan', 'Randublatung', '6281315029099', 1),
-(5, 'AHMAD ALI', 'Jakarta', '6281315029099', 2),
-(6, 'RAFIKA DEWI, SE', 'jakarta', '6285781480396', 1);
+(2, 'ADI SETYO N', 'Jalan mekar sari', '62', 2),
+(4, 'Dading Hermawan', 'Randublatung', '62', 1),
+(5, 'AHMAD ALI', 'Jakarta', '62', 2),
+(6, 'RAFIKA DEWI, SE', 'jakarta', '62', 1);
 
 -- --------------------------------------------------------
 
